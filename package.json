@@ -1,0 +1,17 @@
+{
+  "name": "obsidian-open-mcp",
+  "version": "1.0.0",
+  "description": "An MCP server that lets Claude Cowork open files in Obsidian.",
+  "main": "obsidian-open.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "zod": "^4.3.6"
+  }
+}
