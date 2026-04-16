@@ -38,8 +38,7 @@ server.tool(
     vault: z.string().optional().default("My Drive").describe("Obsidian vault name"),
   },
   async ({ file, vault }) => {
-    const params = new URLSearchParams({ vault });
-    const url = `obsidian://open?${params}&file=${encodePathSegments(file)}`;
+    const url = `obsidian://open?vault=${encodeURIComponent(vault)}&file=${encodePathSegments(file)}`;
 
     await new Promise((resolve, reject) => {
       execFile(openCommand(), [url], (error) => {
